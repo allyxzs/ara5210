@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="ARA 5210 Planner Glass Recycling">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0c4a6e"/><stop offset="1" stop-color="#0891b2"/></linearGradient></defs>
+  <rect width="1200" height="300" rx="24" fill="url(#g)"/>
+  <circle cx="1050" cy="70" r="90" fill="#e0f2fe" opacity="0.35"/>
+  <text x="70" y="125" font-family="system-ui, sans-serif" font-size="76" font-weight="700" fill="#ffffff">ARA 5210</text>
+  <text x="72" y="190" font-family="system-ui, sans-serif" font-size="36" fill="#cffafe">Planner · Glass Recycling</text>
+  <text x="72" y="240" font-family="system-ui, sans-serif" font-size="24" fill="#a5f3fc">Crystal core · local-first · EN / PT / ES</text>
+</svg>
